@@ -1,0 +1,87 @@
+[
+  {
+    "file": "00_上海底图来源与精度说明.md",
+    "bytes": 9921,
+    "sha256": "8b5a253ca2222c9f1961ac71f2600965678eb92b4c2e44180af4d411f21802be"
+  },
+  {
+    "file": "06_上海_OSM_现状矢量_SHP.zip",
+    "bytes": 47525793,
+    "sha256": "5c2c5efdb590a7bceb2c35b53ed0cf21a36d379d866e8b5fe8f14e7c552c7bfa"
+  },
+  {
+    "file": "07_上海_OSM_完整标签.osm.pbf",
+    "bytes": 26044814,
+    "sha256": "01523f148109a2f87c465b8fb6cf3351cfbd19c14bb796e2b8e9c61b9974c67f"
+  },
+  {
+    "file": "08_上海_OSM_电力线_开源参考非官方规划.geojson",
+    "bytes": 891391,
+    "sha256": "e2dcacb0b634c65fb03206aabcebdeb79fc0ce03085bc136e97a7f5322affe2d"
+  },
+  {
+    "file": "09_上海_OSM_地铁参考_subway.geojson",
+    "bytes": 1224365,
+    "sha256": "418dd683181517f3d7df5d81e8a6f57686e7f51aa0b7a540dd1add491cad4992"
+  },
+  {
+    "file": "10_上海_OSM_铁路参考_rail.geojson",
+    "bytes": 1361978,
+    "sha256": "cca182e3f99e84c4ae5a639c13fff4e6805e74286997d6d7c4c8bc4acff7c3b9"
+  },
+  {
+    "file": "SHP_道路与轨道/README_Geofabrik.txt",
+    "bytes": 659,
+    "sha256": "e40f164bf85fdc69c49c3f351da7bdc79e60e36ed06eeb9717cb98b00b166022"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_railways_free_1.cpg",
+    "bytes": 6,
+    "sha256": "146d6789ffe033a5297c1ad046e6a62ee35319b86b021444f05b6ea2aa8a1f4a"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_railways_free_1.dbf",
+    "bytes": 977790,
+    "sha256": "7df810b2aadf4cb0ab6d40545823c95d8f3da3045d474c57a623dda6009863dd"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_railways_free_1.prj",
+    "bytes": 144,
+    "sha256": "ffc9162903c37f0867d1e7f36c20036a165f7aa555dda24c1ae0ee4328d2977f"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_railways_free_1.shp",
+    "bytes": 1224740,
+    "sha256": "62a2189ebce6030e2a56746ccca8d092a04aacd8fdd229f216e898ae5c189c15"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_railways_free_1.shx",
+    "bytes": 49284,
+    "sha256": "926e1098878ff6c2b7b9a482a588322adcf53b0fc8953bb4b92f4c4a23823021"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_roads_free_1.cpg",
+    "bytes": 6,
+    "sha256": "146d6789ffe033a5297c1ad046e6a62ee35319b86b021444f05b6ea2aa8a1f4a"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_roads_free_1.dbf",
+    "bytes": 38995092,
+    "sha256": "7e50c4d407649b89cd7dc56a74691164d999d7f18b428f6d357516017fbee5d7"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_roads_free_1.prj",
+    "bytes": 144,
+    "sha256": "ffc9162903c37f0867d1e7f36c20036a165f7aa555dda24c1ae0ee4328d2977f"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_roads_free_1.shp",
+    "bytes": 30483460,
+    "sha256": "31f68e327cd5eae84dd4a021b578be96cc20092b7dcffa2b4237be0fdd486d5b"
+  },
+  {
+    "file": "SHP_道路与轨道/gis_osm_roads_free_1.shx",
+    "bytes": 1704788,
+    "sha256": "05d5f550923f044f3e48d1a6f4aca73d8aecbc57beb5c07ead6f8b342c2d8b72"
+  }
+]
